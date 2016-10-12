@@ -16,3 +16,5 @@ Rozhodl jsem se vytvořit aplikaci s pracovním názvem I've been there, kde se 
 # Druhý týden (10-16.9.2016)
 * Základní vzhled webové stranky, která využívá API
 * Implementace funkcí používajících Google Maps API
+* Zprovoznění Facebook Loginu. Na to už nestačil vývoj na localhostu, proto jsem vytvořil GitHub page https://matyapav.github.io/VIA_semestral_work/ na které web běží.
+*
