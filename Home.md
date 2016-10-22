@@ -1,6 +1,6 @@
 Tato wiki stránka slouží pro nahlédnutí do procesu tvorby semestrální práce do předmětu Vývoj internetových aplikací.
 
-# První týden (3-9.9.2016)
+# První týden (3-9.10.2016)
 * Založen repozitář zde na GitHubu
 * Prostudování a instalace Node.js a Express.
 * Vymýšlení tématu semestrální práce.
@@ -13,8 +13,10 @@ Rozhodl jsem se vytvořit aplikaci s pracovním názvem I've been there, kde se 
 * Facebook API - login, přátelé
 * Moje API - označení místa, přidání poznámky, výpis navštívených míst, user management
 
-# Druhý týden (10-16.9.2016)
+# Druhý týden (10-16.10.2016)
 * Základní vzhled webové stranky, která využívá API
 * Implementace funkcí používajících Google Maps API
 * Zprovoznění Facebook Loginu. Na to už nestačil vývoj na localhostu, proto jsem vytvořil GitHub page https://matyapav.github.io/VIA_semestral_work/ na které web běží.
-*
+
+# Třetí týden (17-23.10.2016)
+* Studium Expressu a tvoření vlastního API
