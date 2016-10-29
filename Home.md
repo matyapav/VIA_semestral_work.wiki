@@ -22,7 +22,7 @@ Rozhodl jsem se vytvořit aplikaci s pracovním názvem I've been there, kde se 
 * Studium Expressu a tvoření vlastního API
 
 #Čtvrtý týden (24.10-30.10.2016)
-* Rozběhnutí Node.js aplikace s Expressem na Openshiftu (https://ivebeenthere-matyapav.rhcloud.com)
+* Rozběhnutí Node.js aplikace s Expressem na Openshiftu (https://ivebeenthereapi-matyapav.rhcloud.com)
 * Appka využívá MongoDB, administrace skrz RockMongo
 * Implementace CRUD pro usera
 * FB login nyní vytvoří nového usera v DB pokud ještě neexistuje (podle shodnosti emailu)
