@@ -26,3 +26,8 @@ Rozhodl jsem se vytvořit aplikaci s pracovním názvem I've been there, kde se 
 * Appka využívá MongoDB, administrace skrz RockMongo
 * Implementace CRUD pro usera
 * FB login nyní vytvoří nového usera v DB pokud ještě neexistuje (podle shodnosti emailu)
+
+#Pátý týden (1.11-6.11.2016)
+* Oprava chování FB loginu (nyní pokud je user přihlášen při refreshi zůstává přihlášen a obdobně s odhlášením)
+* Mírné stylování stránky
+* ...
