@@ -30,4 +30,7 @@ Rozhodl jsem se vytvořit aplikaci s pracovním názvem I've been there, kde se 
 #Pátý týden (1.11-6.11.2016)
 * Oprava chování FB loginu (nyní pokud je user přihlášen při refreshi zůstává přihlášen a obdobně s odhlášením)
 * Mírné stylování stránky
-* ...
+
+#Šestý týden (7.11-13.11.20160
+* Databázový model pro Místo
+* Cesty pro CRUD operace nad místem
