@@ -34,3 +34,4 @@ Rozhodl jsem se vytvořit aplikaci s pracovním názvem I've been there, kde se 
 #Šestý týden (7.11-13.11.20160
 * Databázový model pro Místo
 * Cesty pro CRUD operace nad místem
+* Funkcionality pro připojení místa k uživateli a odpojení místa od uživatele
