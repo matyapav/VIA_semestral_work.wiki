@@ -35,10 +35,12 @@ Rozhodl jsem se vytvořit aplikaci s pracovním názvem I've been there, kde se 
 * Databázový model pro Místo
 * Cesty pro CRUD operace nad místem
 * Funkcionality pro připojení místa k uživateli a odpojení místa od uživatele
+
 #Sedmý týden (14.11 - 20.11.2016)
 * Pauza
 #Osmý týden (21.11 - 27.11.2016)
 * Pauza
+
 #Devátý týden (28.11.2016 - 4.12.2016)
 * Implementováno přidání a zobrazení poznámek
 * Zobrazení FB přátel, kteří navštívili dané místo
