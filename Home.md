@@ -7,7 +7,7 @@ Tato wiki stránka slouží pro nahlédnutí do procesu tvorby semestrální pr�
 
 ## Téma semestrální práce
 Rozhodl jsem se vytvořit aplikaci s pracovním názvem I've been there, kde se uživateli zobrazí na mapě restaurace a podobné podniky v jeho okolí (radius si specifikuje uživatel sám), o kterých si může zobrazit info a označit je, že už v nich byl, popřípadě si k nim přidat poznámku. Rád bych, aby taky viděl, kdo z jeho přátel navštívil stejný podnik. Uživatel se tedy bude muset registrovat a přihlásit.
-
+![Logo](https://github.com/matyapav/VIA_semestral_work/blob/master/images/ivebeentherelogo.png)
 ### Která API zastanou výše zmíněné funkce
 * Google Maps API - zobrazení mapy, vyhledání restaurací v daném okolí a jejich vyznačení na mapě.
 * Facebook API - login, přátelé
