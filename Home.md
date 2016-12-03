@@ -31,7 +31,18 @@ Rozhodl jsem se vytvořit aplikaci s pracovním názvem I've been there, kde se 
 * Oprava chování FB loginu (nyní pokud je user přihlášen při refreshi zůstává přihlášen a obdobně s odhlášením)
 * Mírné stylování stránky
 
-#Šestý týden (7.11-13.11.20160
+#Šestý týden (7.11-13.11.2016)
 * Databázový model pro Místo
 * Cesty pro CRUD operace nad místem
 * Funkcionality pro připojení místa k uživateli a odpojení místa od uživatele
+#Sedmý týden (14.11 - 20.11.2016)
+* Pauza
+#Osmý týden (21.11 - 27.11.2016)
+* Pauza
+#Devátý týden (28.11.2016 - 4.12.2016)
+* Implementováno přidání a zobrazení poznámek
+* Zobrazení FB přátel, kteří navštívili dané místo
+* Tvorba loga pro appku
+* Stylování
+* Code refactoring
+* Testování první "finální" verze
