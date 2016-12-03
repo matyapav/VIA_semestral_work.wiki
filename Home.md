@@ -38,6 +38,7 @@ Rozhodl jsem se vytvořit aplikaci s pracovním názvem I've been there, kde se 
 
 #Sedmý týden (14.11 - 20.11.2016)
 * Pauza
+
 #Osmý týden (21.11 - 27.11.2016)
 * Pauza
 
