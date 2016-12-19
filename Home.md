@@ -50,3 +50,10 @@ Rozhodl jsem se vytvořit aplikaci s pracovním názvem I've been there, kde se 
 * Stylování
 * Code refactoring
 * Testování první "finální" verze
+
+#Desátý týden (5.12.2016 - 11.12.2016)
+* Pauza
+
+#Jedenáctý týden (12.12.2016 - 18.12.2016)
+* Drobné kosmetické úpravy
+* Přidání dalších typů míst k vyhledání
